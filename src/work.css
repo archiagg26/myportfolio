@@ -1,0 +1,312 @@
+#work {
+  padding-block: clamp(48px, 5vw, 80px);
+  padding-inline: max(6%, (100% - 1400px)/2);
+}
+#work .productIntro,
+#work article,
+#work .productMeta,
+#work figcaption,
+#work .productBar,
+#work .productLinks,
+#work .productTags {
+  display: flex;
+  align-items: center;
+}
+#work .productIntro {
+  justify-content: space-between;
+  gap: 24px;
+  margin: 14px 0 30px;
+}
+#work .productIntro h2 {
+  font-size: clamp(44px, 5.5vw, 90px);
+  margin: 0;
+}
+#work .productIntro p {
+  color: var(--wine);
+  font: 600 clamp(22px, 2.1vw, 34px)/1 var(--pen);
+  width: 10em;
+  rotate: -6deg;
+}
+#work article {
+  padding: clamp(34px, 3vw, 52px) 0;
+  border-top: 1px solid #a51c3044;
+  gap: 5%;
+  justify-content: space-between;
+}
+#work article:nth-of-type(even) {
+  flex-direction: row-reverse;
+}
+#work .productCopy {
+  width: 44%;
+  font-size: clamp(15px, 1.12vw, 18px);
+  line-height: 1.55;
+}
+#work .productMeta {
+  gap: 16px;
+  letter-spacing: 0.12em;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: var(--wine);
+}
+#work .productMeta span {
+  font: 400 clamp(32px, 3.3vw, 54px)/1 Anton;
+  opacity: 0.68;
+  letter-spacing: -0.03em;
+}
+#work h3 {
+  font-size: clamp(42px, 4.3vw, 70px);
+  text-transform: uppercase;
+  margin: 8px 0 12px;
+}
+#work strong {
+  display: block;
+  color: var(--wine);
+  margin-top: 10px;
+}
+#work ul {
+  margin: 13px 0;
+  display: grid;
+  gap: 5px;
+}
+#work li {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  font-size: 0.94em;
+}
+#work li:before {
+  content: "✦";
+  color: var(--wine);
+  font-size: 0.8em;
+}
+#work .productRole {
+  border-left: 3px solid var(--pink);
+  padding-left: 12px;
+  font-size: 0.91em;
+}
+#work .productTags,
+#work .productLinks {
+  gap: 8px;
+  flex-wrap: wrap;
+}
+#work .productTags {
+  margin: 15px 0 18px;
+}
+#work .productTags span {
+  font-size: 13px;
+  padding: 3px 10px;
+  border-radius: 5px;
+  color: var(--wine);
+  background: #a51c300c;
+  border: 1px solid #a51c302e;
+}
+#work .productLinks a {
+  padding: 11px 15px;
+  font-size: 14px;
+  gap: 7px;
+}
+#work a svg {
+  transition: transform 0.25s;
+}
+#work a:hover svg {
+  transform: translate(2px, -2px);
+}
+#work .productGallery {
+  width: 51%;
+  container-type: inline-size;
+}
+#work .productCanvas {
+  position: relative;
+  --pad: clamp(32px, 6.7cqw, 48px);
+  padding: var(--pad) calc(var(--pad) + 10%) calc(var(--pad) + 4%) var(--pad);
+  border-radius: 14px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Cpath d='M28 0H0V28' fill='none' stroke='%23291b1b' stroke-opacity='.09'/%3E%3C/svg%3E");
+}
+#work [data-project="Creovate"] {
+  background-color: #d9c3f1;
+}
+#work [data-project="CreatorLink"] {
+  background-color: #ebc0ce;
+}
+#work [data-project="CareDetect"] {
+  background-color: #cfdfd4;
+}
+#work [data-project="CityConnect"] {
+  background-color: #cbdded;
+}
+#work .productFrame {
+  border: 2px solid #302932;
+  border-radius: 10px;
+  background: #302932;
+  overflow: hidden;
+  box-shadow:
+    0 20px 32px -12px #29162f4a,
+    0 6px 10px -4px #29162f38,
+    0 1px 2px #29162f29;
+  translate: var(--shift-x, 0px) var(--shift-y, 0px);
+  transition: translate 0.35s ease-out;
+}
+#work .productBar {
+  justify-content: space-between;
+  padding: 0 14px;
+  height: 36px;
+  font-size: clamp(11px, 1vw, 14px);
+  color: #fffaf6;
+  background: #302932;
+  border-bottom: 1px solid #48222633;
+}
+#work .productBar span {
+  font-size: 8px;
+  color: #f4b6c2;
+}
+#work .productScreen {
+  position: relative;
+  aspect-ratio: 8/5;
+  overflow: hidden;
+}
+#work .productScreen img,
+#work video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+#work .productScreen img {
+  animation: productIn 0.45s ease-out;
+}
+#work video {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.28s;
+  pointer-events: none;
+}
+#work video.playing {
+  opacity: 1;
+}
+#work .productPhone {
+  position: absolute;
+  right: var(--pad);
+  bottom: var(--pad);
+  width: 19%;
+  aspect-ratio: 390/844;
+  box-sizing: content-box;
+  border: clamp(3px, 0.68cqw, 5px) solid #251f26;
+  border-radius: 14% / 7%;
+  box-shadow:
+    0 16px 21px -7px #22142754,
+    0 5px 9px #22142733,
+    0 0 0 1px #ffffff70;
+  translate: calc(var(--shift-x, 0px) * 2.1) calc(var(--shift-y, 0px) * 2.1);
+  transition: translate 0.35s ease-out;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  #work .productPhone:hover {
+    translate: calc(var(--shift-x, 0px) * 2.1)
+      calc(var(--shift-y, 0px) * 2.1 - 6px);
+  }
+}
+#work .productCanvas:focus-within {
+  outline: 2px solid var(--wine);
+  outline-offset: 3px;
+}
+#work figcaption {
+  gap: 8px;
+  margin-top: 12px;
+  color: var(--wine);
+  font-size: 13px;
+}
+#work figcaption span {
+  margin-right: auto;
+}
+#work figcaption button {
+  height: 40px;
+  width: 40px;
+  border: 1px solid #a51c3055;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+#work figcaption button:hover {
+  background: var(--wine);
+  color: var(--cream);
+}
+@keyframes productIn {
+  from {
+    opacity: 0;
+    transform: scale(1.035);
+  }
+}
+@media (max-width: 940px) {
+  #work article,
+  #work article:nth-of-type(even) {
+    flex-direction: column;
+    gap: 20px;
+  }
+  #work .productCopy,
+  #work .productGallery {
+    width: 100%;
+    max-width: 650px;
+  }
+  #work .productIntro {
+    align-items: start;
+    flex-direction: column;
+    gap: 12px;
+  }
+  #work .productIntro p {
+    width: auto;
+    rotate: -3deg;
+  }
+  #work figcaption {
+    font-size: 12px;
+    gap: 5px;
+  }
+  #work .productBar {
+    padding: 0 9px;
+    height: 31px;
+  }
+  #work .productMeta {
+    gap: 12px;
+    font-size: 11px;
+  }
+  #work .productLinks a {
+    padding: 12px 14px;
+  }
+}
+@media (max-width: 480px) {
+  #work .productBar {
+    font-size: 10px;
+  }
+  #work figcaption span {
+    max-width: 12em;
+  }
+  #work .productBar span {
+    font-size: 7px;
+  }
+}
+
+@container (max-width: 480px) {
+  #work .productCanvas {
+    --pad: 6cqw;
+    padding-block: 8cqw 11cqw;
+    border-radius: 10px;
+  }
+  #work .productBar {
+    font-size: clamp(9px, 2.65cqw, 12px);
+    height: clamp(26px, 8cqw, 32px);
+    padding: 0 2cqw;
+  }
+  #work .productBar span {
+    font-size: 6px;
+  }
+  #work .productBar svg {
+    width: 12px;
+  }
+  #work .productFrame {
+    border-radius: 7px;
+  }
+  #work .productPhone {
+    bottom: 7cqw;
+    width: 21%;
+  }
+}

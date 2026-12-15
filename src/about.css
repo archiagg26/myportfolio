@@ -1,0 +1,177 @@
+#about {
+  background: color-mix(in srgb, var(--pink) 30%, var(--cream));
+  color: #291b1b;
+  padding: clamp(64px, 6vw, 110px) 6%;
+}
+#about .aboutSpread {
+  max-width: 1430px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 44fr 56fr;
+  align-items: center;
+  gap: 5%;
+}
+#about .aboutBio small {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+#about .aboutBio small:before {
+  content: "";
+  width: 44px;
+  border-top: 1px solid;
+}
+#about h2 {
+  font-size: clamp(45px, 5.15vw, 85px);
+  margin: 28px 0 36px;
+  line-height: 1.09;
+}
+#about em {
+  position: relative;
+}
+#about em:after,
+#about button span:after {
+  content: "";
+  position: absolute;
+  bottom: -0.09em;
+  left: 0;
+  width: 100%;
+  height: 0.12em;
+  border-top: 4px solid var(--wine);
+  border-radius: 50%;
+  transform: rotate(-4deg);
+}
+#about .aboutBio p {
+  font-size: clamp(16px, 1.17vw, 19px);
+  line-height: 1.75;
+  max-width: 48ch;
+}
+#about .aboutDegree {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #a51c3055;
+  font-size: clamp(14px, 1.05vw, 17px);
+  line-height: 1.8;
+}
+#about .aboutDegree span {
+  color: var(--wine);
+  margin: 0 6px;
+}
+#about .aboutBoard {
+  text-align: center;
+  background: radial-gradient(#a51c3030 0.85px, transparent 1px) center/17px
+    17px;
+}
+#about h3 {
+  font: 600 clamp(34px, 3.1vw, 54px)/1.1 var(--pen);
+  letter-spacing: -0.02em;
+  transform: rotate(-3deg);
+  margin-bottom: 22px;
+}
+#about .aboutObjects {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(15px, 1.6vw, 29px) 0;
+}
+#about button {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 6px;
+  font: 600 clamp(22px, 2vw, 35px)/1.3 var(--pen);
+  color: inherit;
+}
+#about button svg {
+  width: clamp(120px, 11.8vw, 188px);
+  rotate: -9deg;
+  filter: drop-shadow(2px 4px 0 #8e213434);
+  transition:
+    scale 0.35s,
+    rotate 0.35s,
+    translate 0.35s;
+}
+#about button:nth-child(even) svg {
+  rotate: 8deg;
+}
+#about button span {
+  position: relative;
+  transition: color 0.3s;
+}
+#about button span:after {
+  transform: rotate(-4deg) scaleX(0);
+  transition: transform 0.3s;
+  border-width: 3px;
+}
+#about button[aria-pressed="true"] span {
+  color: var(--wine);
+}
+#about button[aria-pressed="true"] span:after {
+  transform: rotate(-4deg);
+}
+#about button[aria-pressed="true"] svg {
+  scale: 1.09;
+  rotate: -2deg;
+  translate: 0 -4px;
+}
+#about-detail {
+  background: var(--cream);
+  margin: 32px auto 0;
+  max-width: 580px;
+  display: grid;
+  align-items: center;
+  min-height: 6.5em;
+  padding: 14px 6%;
+  position: relative;
+  color: var(--wine);
+  font-size: clamp(15px, 1.1vw, 18px);
+  line-height: 1.5;
+  border-block: 1px solid #a51c3055;
+}
+#about-detail:before {
+  content: "✦";
+  position: absolute;
+  top: -0.8em;
+  left: 48%;
+  font-size: 21px;
+}
+#about-detail p {
+  animation: aboutNoteIn 0.32s ease-out;
+}
+@keyframes aboutNoteIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+@media (max-width: 900px) {
+  #about .aboutSpread {
+    grid-template-columns: 100%;
+    max-width: 620px;
+    gap: 48px;
+  }
+  #about h2 {
+    font-size: clamp(36px, 9.4vw, 68px);
+  }
+  #about h3 {
+    font-size: clamp(29px, 7vw, 40px);
+  }
+  #about button {
+    font-size: clamp(18px, 5.5vw, 28px);
+  }
+  #about button svg {
+    width: min(33vw, 150px);
+  }
+  #about-detail {
+    min-height: 8em;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #about-detail p {
+    animation: none;
+  }
+  #about button svg,
+  #about button span,
+  #about button span:after {
+    transition: none;
+  }
+}

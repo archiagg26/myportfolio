@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 620">
+<defs>
+<radialGradient id="skin" cx=".38" cy=".31" r=".72"><stop stop-color="#ff5864"/><stop offset=".36" stop-color="#eb0927"/><stop offset=".69" stop-color="#a10020"/><stop offset=".9" stop-color="#560019"/><stop offset="1" stop-color="#9b1336"/></radialGradient>
+<linearGradient id="stem"><stop stop-color="#282005"/><stop offset=".32" stop-color="#9a913c"/><stop offset=".55" stop-color="#535616"/><stop offset="1" stop-color="#24290d"/></linearGradient>
+<linearGradient id="leaf" x2=".3" y2="1"><stop stop-color="#121e06"/><stop offset=".6" stop-color="#4c5d13"/><stop offset="1" stop-color="#97a037"/></linearGradient>
+<filter id="soft"><feGaussianBlur stdDeviation="5"/></filter><filter id="glow"><feGaussianBlur stdDeviation="13"/></filter>
+<g id="fruit">
+<path d="M0-115C-128-174-198-32-123 85C-78 151 14 172 90 115C177 50 169-89 73-117C45-126 26-117 0-115" fill="url(#skin)"/>
+<ellipse rx="57" ry="23" cy="-94" fill="#590020" filter="url(#glow)"/>
+<path d="M-42-110Q-23-70 42-107Q-1-66-42-110" fill="#fe7791" filter="url(#soft)"/>
+<path d="M-121 6Q-110-106-32-84Q-76-43-121 6" fill="#ffb2b5" filter="url(#glow)"/>
+<path d="M-113-30Q-99-81-54-78L-66-57Q-95-50-113-30" fill="#fff4ed" filter="url(#soft)"/>
+<ellipse cx="-87" cy="-58" rx="18" ry="6" transform="rotate(-33 -87 -58)" fill="white"/>
+<ellipse cx="-114" cy="-9" rx="6" ry="12" transform="rotate(19 -114 -9)" fill="white" opacity=".85"/>
+<path d="M48-100Q121-96 134-5Q109-76 48-100" fill="#ffced2" filter="url(#soft)"/>
+<path d="M-106 72Q-19 196 105 76Q-8 215-106 72" fill="#ff6b92" filter="url(#soft)"/>
+</g></defs>
+<use href="#fruit" transform="translate(173 458) rotate(-14) scale(1.06)"/>
+<use href="#fruit" transform="translate(422 404) rotate(14) scale(1.1)"/>
+<path d="M146 365Q246 224 342 27Q346 16 359 28Q360 113 446 300Q443 310 433 303Q356 145 345 58Q265 227 154 368Z" fill="url(#stem)"/>
+<path d="M349 52Q225 2 161 92Q257 151 349 52" fill="url(#leaf)"/>
+<path d="M347 53Q213 49 161 92Q260 144 347 53" fill="#213205"/>
+<path d="M357 55Q467 31 550 154Q405 172 357 55" fill="url(#leaf)"/>
+<path d="M357 55Q486 98 550 154Q410 163 357 55" fill="#233107"/>
+<path d="M358 56Q494 100 546 151M344 52Q203 58 165 91" fill="none" stroke="#989348" stroke-width="2"/>
+<g fill="#fff8ef"><path id="shine" d="M5 0Q5 27 25 30Q5 32 5 60Q4 32-15 30Q4 27 5 0" transform="translate(95 374)"/><use href="#shine" transform="translate(274 -54) scale(.87)"/></g>
+</svg>
